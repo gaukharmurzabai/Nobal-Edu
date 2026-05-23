@@ -1,0 +1,22 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.derivedData/
+.derivedDataSim/
+.derivedBuild/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Local / scratch
+message.txt
+
+# Backend secrets
+NovalEdu/.env
+.env
+.env.*
+!.env.example
+!NovalEdu/.env.example
